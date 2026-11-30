@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "Reference ebuilds",
-  "message": "in sync",
-  "color": "brightgreen"
+  "message": "diverged",
+  "color": "yellow"
 }
